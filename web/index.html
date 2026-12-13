@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>ALEX · Elevation Studio</title>
+  <link rel="stylesheet" href="app.css?v=r17"><script src="app.js?v=r17" defer></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#"><span class="brand-mark">A</span><span>ALEX<small>ELEVATION STUDIO</small></span></a>
+    <button id="new-project" class="button primary sidebar-new"><span>＋</span> New design</button>
+    <div class="sidebar-label">YOUR PROJECTS</div>
+    <nav id="project-list" aria-label="Saved projects"><p class="muted empty-projects">Your designs will live here.</p></nav>
+    <div class="sidebar-bottom"><span class="live-dot"></span><span id="engine-status">Checking your studio…</span></div>
+    <p class="sidebar-note">A fresh facade.<br>The same building and view.</p>
+  </aside>
+  <dialog id="finish-dialog" aria-labelledby="finish-title">
+    <div class="swatch-head"><div><span class="eyebrow">ACP FINISH LIBRARY</span><h2 id="finish-title">Choose a finish</h2></div>
+      <button type="button" id="finish-close" aria-label="Close finish picker">×</button></div>
+    <input type="search" id="finish-search" aria-label="Search by product name or code" placeholder="Search name or product code">
+    <div id="swatch-grid" class="swatch-grid"></div>
+  </dialog>
+  <main>
+    <header class="topbar"><span>THE DESIGN WORKSPACE</span><span class="topbar-tag">Your building, your theme <span class="tiny-dot"></span></span></header>
+    <div id="storage-alert" class="notice" role="status" hidden></div>
+    <div id="connection-alert" class="notice" role="status" hidden></div>
+    <section id="create-view">
+      <div class="intro"><div class="eyebrow">FROM YOUR PHOTO TO YOUR FACADE</div><h1>Give your building<br>a fresh point of view.</h1><p>Two distinct designs. Thoughtful colours, clean finishes,<br class="desktop-break"> and just the right touch of your materials.</p></div>
+      <form id="design-form" class="create-grid">
+        <section class="panel photo-panel"><div class="section-heading"><span class="step-number">01</span><div><h2>Your building</h2><p>Start with a clear photo of the front.</p></div></div>
+          <label id="drop-zone" class="drop-zone" for="image-input" tabindex="0">
+            <input id="image-input" type="file" accept="image/jpeg,image/png,image/webp" class="visually-hidden">
+            <div id="upload-placeholder">
+              <svg class="building-art" viewBox="0 0 270 170" fill="none" aria-hidden="true"><path d="M15 144h240" stroke="#C5C3B6"/><path d="M47 144V54l66-20v110M113 144V34l110 23v87" fill="#E9EBE3" stroke="#849384" stroke-width="1.4"/><path d="M58 57l44-13v40l-44 8V57Z" fill="#C1CCBC"/><path d="M126 50l84 16v31l-84-10V50Z" fill="#D3DBC9"/><path d="M62 108l34-4v40H62v-36Z" fill="#91A68F"/><path d="M131 103l24 2v39h-24v-41Z" fill="#fff"/><path d="M169 107l40 3v34h-40v-37Z" fill="#BBA58B"/><path d="M126 90l86 10M42 97l71-11M113 86l115 16M170 110v31m8-30v30m8-29v29m8-28v28m8-27v27" stroke="#849384"/><path d="M43 148h186M29 155h214" stroke="#D8D9CE"/></svg>
+              <strong>Drop your building photo here</strong><span>or <u>browse files</u></span><small>JPG, PNG or WebP · up to 12 MB</small>
+            </div>
+            <img id="upload-preview" alt="Your uploaded building" hidden>
+            <span id="change-photo" class="change-photo" hidden>Change photo</span>
+          </label>
+          <div id="file-info" class="file-info">Keep the whole building in frame, including its roof and entrance.</div>
+          <div class="surface-note"><span class="swatch-stack"><i></i><i></i><i></i></span><div><strong>Materials where they belong</strong><p>Choose your ACP finishes from the swatch library or let Studio pick. <a href="catalog" target="_blank" rel="noopener">View product catalogue</a>.</p></div></div>
+        </section>
+        <section class="panel preferences-panel"><div class="section-heading"><span class="step-number">02</span><div><h2>Make it your own</h2><p>A few choices to set the direction.</p></div></div>
+          <label class="field type-field">Building type<select id="building-type" name="building_type"></select></label>
+          <div class="fields-grid"><label class="field">Building subtype<select id="subtype" name="subtype"></select></label><label class="field">Design theme<select id="theme" name="theme"></select></label>
+            <label class="field">Paint colours<select id="palette" name="palette"></select></label><label class="field">Surface finish<select id="finish" name="finish"></select></label></div>
+          <label class="field name-field" hidden><span id="name-label">Entrance nameplate <span class="optional">optional</span></span><input id="business-name" name="business_name" maxlength="40" placeholder="Leave blank for no nameplate"></label>
+          <p class="field-help">No logos, names or brand marks. Leave colours and finish on Auto to explore a fresh combination.</p>
+          <fieldset class="initial-materials" id="initial-materials">
+            <legend>ACP finishes</legend>
+            <p class="field-help">Choose your finishes. Pick a specific sheet or leave Auto on. Studio applies them to both designs automatically.</p>
+            <div class="material-case-buttons" role="group" aria-label="Materials for new design">
+              <button type="button" class="button secondary" data-create-case="wood" aria-pressed="false">Wood</button>
+              <button type="button" class="button secondary" data-create-case="acp" aria-pressed="false">Solid Colour</button>
+              <button type="button" class="button secondary" data-create-case="marble" aria-pressed="false">Marble</button>
+              <button type="button" class="button secondary" data-create-case="wood-acp" aria-pressed="false">Wood + Solid Colour</button>
+              <button type="button" class="button secondary" data-create-case="acp-marble" aria-pressed="false">Solid Colour + Marble</button>
+              <button type="button" class="button secondary" data-create-case="wood-marble" aria-pressed="false">Marble + Wood</button>
+              <button type="button" class="button secondary" data-create-case="all" aria-pressed="false">Wood + Marble + Solid Colour</button>
+            </div>
+            <p id="initial-material-status" class="field-help" aria-live="polite">Choose a combination to enable generation.</p>
+            <div id="finish-picks" class="finish-picks"></div>
+            <button type="button" id="load-swatches" class="load-swatches" hidden>Load catalogue from Drive</button>
+            <p class="field-help" role="status" id="swatch-status"></p>
+          </fieldset>
+          <details class="advanced"><summary>More options</summary><label class="field">Random seed<input id="seed" name="seed" type="number" min="-1" max="9007199254740991" value="-1" step="1"></label><p class="field-help">−1 creates a fresh selection. A fixed seed repeats swatch selection and stage seeds with the same catalogue and settings. Images can vary.</p></details>
+          <div id="form-error" class="error" role="alert" hidden></div>
+          <button id="generate" class="button primary generate" type="submit" disabled>Create my two designs <span>↗</span></button>
+          <p class="button-note">Original angle and building structure are part of the design brief.</p>
+        </section>
+      </form>
+      <div class="process-strip"><span><b>01</b> Clean up the photo</span><span>→</span><span><b>02</b> Create two designs</span><span>→</span><span><b>03</b> Apply finishes automatically</span></div>
+    </section>
+    <section id="project-view" hidden>
+      <div class="project-header"><div><div class="eyebrow">YOUR ELEVATION PROJECT</div><h1 id="project-title">Your designs</h1><p id="project-subtitle" class="muted"></p></div><span id="project-badge" class="status-badge">In progress</span></div>
+      <div id="job-error" class="error result-error" role="alert" hidden><strong id="job-error-title">This project needs attention</strong><p id="job-error-text"></p><button id="retry" class="button secondary">Resume / retry</button></div>
+      <section id="progress-panel" class="panel progress-panel" aria-live="polite"><div class="progress-heading"><div><span class="eyebrow">YOUR STUDIO IS AT WORK</span><h2 id="current-stage">Preparing your photo</h2></div><div class="spinner" aria-hidden="true"></div></div><p class="muted">Keep this tab open until both designs finish. Save the ZIP before your temporary worker stops.</p><ol id="stage-list" class="stage-list"></ol></section>
+      <section id="base-designs-panel" class="base-designs-panel" hidden aria-label="Saved elevation designs">
+        <div class="results-heading"><div><span class="eyebrow">YOUR ELEVATION DESIGNS</span><h2>Before your materials.</h2><p>Qwen 2511 designs the building first. Your selected sheets are applied in the next step.</p></div></div>
+        <div class="result-grid" id="base-design-grid"></div>
+        <p id="base-designs-empty" class="notice" hidden>These original design files are unavailable for this result. Generate 2 new designs to save a fresh pair.</p>
+      </section>
+      <div id="results-section" hidden><div class="results-heading"><div><h2>With your materials.</h2><p>Check the placement and colours. Choose one finished design below to make a video. <span id="material-stage-badge" class="status-badge" hidden></span></p></div><a id="images-download" class="button secondary" download hidden>↓ Download images</a></div>
+        <div class="result-grid" id="result-grid"></div>
+        <p id="quality-notice" class="notice" hidden></p><p class="geometry-note">Check the building shape and angle against the saved base design.</p>
+        <section class="panel redesign-panel" aria-label="More designs">
+          <div><h3>Try another pair</h3><p>Keep your photo and selected sheets. Create two new designs and apply the finishes automatically.</p><p id="design-round" class="field-help"></p></div>
+          <div class="redesign-actions"><button id="refresh-designs" class="button primary" disabled>Generate 2 new designs</button><button id="previous-designs" class="button secondary" hidden>View previous round</button></div>
+          <details id="regen-settings" class="advanced">
+            <summary>Change finishes on the saved designs</summary>
+            <p class="field-help">Keep the base designs and change only the sheets you choose. Auto picks a new sample. None leaves that finish as shown in the base.</p>
+            <label class="field">Apply to<select id="regen-option"><option value="both">Both designs</option><option value="1">Design 1 only</option><option value="2">Design 2 only</option></select></label>
+            <p id="catalog-warning" role="status" hidden></p>
+            <div hidden><select id="regen-primary-wood" aria-label="Wood"></select><select id="regen-primary-acp" aria-label="Solid Colour"></select><select id="regen-marble" aria-label="Marble"></select></div>
+            <div id="regen-picks" class="finish-picks"></div>
+            <button id="regenerate-materials" class="button secondary" disabled>Regenerate materials only</button>
+          </details>
+          <p id="redesign-error" class="error" role="alert" hidden></p>
+        </section>
+        <details class="panel comparison"><summary>Compare with your original building</summary><div class="comparison-grid"><figure><figcaption>Original photo</figcaption><img id="original-image" alt="Original building photo"></figure><figure><figcaption>Cleaned building</figcaption><img id="cleaned-image" alt="Cleaned building photo"></figure></div></details>
+      </div>
+      <details id="material-comparison-panel" class="panel comparison" hidden><summary>Advanced material tests · uses GPU time</summary>
+        <div class="results-heading"><div><span class="eyebrow">MATERIAL DIAGNOSTICS</span><h2>Compare material combinations</h2><p>Click a combination to run one Qwen 2.1 edit with random catalog textures. Existing final designs stay unchanged.</p></div><a id="comparison-download" class="button secondary" download hidden>↓ Download comparison ZIP</a></div>
+        <div class="fields-grid"><label class="field">Saved base design<select id="comparison-option"><option value="1">Design 1</option><option value="2">Design 2</option></select></label><label class="field">Fixed seed<input id="comparison-seed" type="number" min="0" max="9007199254740991" step="1" value="777"></label></div>
+        <div class="material-case-buttons" aria-label="Random material tests">
+          <button type="button" class="button secondary" data-material-case="wood" disabled>Wood</button>
+          <button type="button" class="button secondary" data-material-case="acp" disabled>Solid Colour</button>
+          <button type="button" class="button secondary" data-material-case="marble" disabled>Marble</button>
+          <button type="button" class="button secondary" data-material-case="wood-acp" disabled>Wood + Solid Colour</button>
+          <button type="button" class="button secondary" data-material-case="acp-marble" disabled>Solid Colour + Marble</button>
+          <button type="button" class="button secondary" data-material-case="wood-marble" disabled>Marble + Wood</button>
+          <button type="button" class="button secondary" data-material-case="all" disabled>Wood + Marble + Solid Colour</button>
+          <button type="button" class="button primary" data-material-case="all-tests" disabled>Run all 7 tests</button>
+        </div>
+        <p id="comparison-products" class="field-help">Each button randomly picks one available texture per named material. Run all 7 reuses the same three textures across every case.</p>
+        <p id="comparison-status" role="status" class="field-help"></p><p id="comparison-error" class="error" role="alert" hidden></p>
+        <div id="comparison-grid" class="result-grid material-comparison-grid"></div>
+      </details>
+      <p class="project-id">Project <span id="project-id"></span></p>
+    </section>
+    <footer><span>ALEX ELEVATION STUDIO · V22 R17 · DESIGNS + VIDEO</span><span>Designed around your building.</span></footer>
+  </main>
+</body></html>
