@@ -1,0 +1,819 @@
+    {
+      "wood": [
+        {
+          "id": "T25_ALW-5050",
+          "name": "ALW-5050",
+          "path": "products/textures/wood/BC_ALW-5050.jpg",
+          "sha256": "50dcc951c26b7548ccd0883bdcf6604a22dbb03598bc0dcf17037d4b9147ecf3",
+          "thumbnail": "products/previews/BC_ALW-5050.jpg",
+          "category": "Wood grain",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALW-5050.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALW-5051",
+          "name": "ALW-5051",
+          "path": "products/textures/wood/BC_ALW-5051.jpg",
+          "sha256": "c6223771499052c896430364b9d8c42a9873b69ae8ceb9755019eb81a4172c4b",
+          "thumbnail": "products/previews/BC_ALW-5051.jpg",
+          "category": "Wood grain",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALW-5051.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALW-5052",
+          "name": "ALW-5052",
+          "path": "products/textures/wood/BC_ALW-5052.jpg",
+          "sha256": "c95dfec980ab900b5b968bb407e5d4ba07c8d421340ddd2a60a8b679d3598700",
+          "thumbnail": "products/previews/BC_ALW-5052.jpg",
+          "category": "Wood grain",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALW-5052.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALW-5053",
+          "name": "ALW-5053",
+          "path": "products/textures/wood/BC_ALW-5053.jpg",
+          "sha256": "3eae9af936083872b7e0d52c2bbab3d1b6fc79df64b4162c8f294aead53f2793",
+          "thumbnail": "products/previews/BC_ALW-5053.jpg",
+          "category": "Wood grain",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALW-5053.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALW-5054",
+          "name": "ALW-5054",
+          "path": "products/textures/wood/BC_ALW-5054.jpg",
+          "sha256": "d758320c4f0af46e35f765b7d12879c7b462bace94eb550cc23706a4f1e2aae6",
+          "thumbnail": "products/previews/BC_ALW-5054.jpg",
+          "category": "Wood grain",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALW-5054.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALW-5056",
+          "name": "ALW-5056",
+          "path": "products/textures/wood/BC_ALW-5056.jpg",
+          "sha256": "d99f5b0c41e43bf1420bb047af55b571568a68fd2342ddc68d2a1a9dd421af8b",
+          "thumbnail": "products/previews/BC_ALW-5056.jpg",
+          "category": "Wood grain",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALW-5056.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALW-5057",
+          "name": "ALW-5057",
+          "path": "products/textures/wood/BC_ALW-5057.jpg",
+          "sha256": "f077be895adeac0d1845d1948bc9ac2cd9dc7227dd5c85814068cf38933c5cb5",
+          "thumbnail": "products/previews/BC_ALW-5057.jpg",
+          "category": "Wood grain",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALW-5057.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALW-5058",
+          "name": "ALW-5058",
+          "path": "products/textures/wood/BC_ALW-5058.jpg",
+          "sha256": "a0458a42fb45d867fd5cedadea0da6cca9b82b4d73adb8b36bbf050f378b6f12",
+          "thumbnail": "products/previews/BC_ALW-5058.jpg",
+          "category": "Wood grain",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALW-5058.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALW-5060",
+          "name": "ALW-5060",
+          "path": "products/textures/wood/BC_ALW-5060.jpg",
+          "sha256": "4841ae96ae2de8aab13a96e63e83878789ec99d55ce798681a68833f7de28d03",
+          "thumbnail": "products/previews/BC_ALW-5060.jpg",
+          "category": "Wood grain",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALW-5060.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALW-5061",
+          "name": "ALW-5061",
+          "path": "products/textures/wood/BC_ALW-5061.jpg",
+          "sha256": "34e68d8e8e21ad9cc5b05771ff5d0586c8b1a83558f41e91d84970d365ff1461",
+          "thumbnail": "products/previews/BC_ALW-5061.jpg",
+          "category": "Wood grain",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALW-5061.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-5001_1",
+          "name": "ALX-5001_1",
+          "path": "products/textures/wood/BC_ALX-5001_1.jpg",
+          "sha256": "b2e6f48a5bf4bdec7414085317031502d18ba725bc0dadc5266e291e3f2d263e",
+          "thumbnail": "products/previews/BC_ALX-5001_1.jpg",
+          "category": "Wood grain",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-5001_1.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-5002",
+          "name": "ALX-5002",
+          "path": "products/textures/wood/BC_ALX-5002.jpg",
+          "sha256": "63c41a994092c62dc7fb94d7c772e10058f98cfcfdf1fe9381e568d7daffc9ca",
+          "thumbnail": "products/previews/BC_ALX-5002.jpg",
+          "category": "Wood grain",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-5002.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-5003_1",
+          "name": "ALX-5003_1",
+          "path": "products/textures/wood/BC_ALX-5003_1.jpg",
+          "sha256": "6e775a606105fccc3d5ea4dce47d6a936c494efa5bc57869a9a05705d6faebce",
+          "thumbnail": "products/previews/BC_ALX-5003_1.jpg",
+          "category": "Wood grain",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-5003_1.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-5004_1",
+          "name": "ALX-5004_1",
+          "path": "products/textures/wood/BC_ALX-5004_1.jpg",
+          "sha256": "e32122f8c711e16b5e027cb6af4e367787428b7e7990a95636c3b6a5cd398ade",
+          "thumbnail": "products/previews/BC_ALX-5004_1.jpg",
+          "category": "Wood grain",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-5004_1.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-5005",
+          "name": "ALX-5005",
+          "path": "products/textures/wood/BC_ALX-5005.jpg",
+          "sha256": "b52cfaf200677b183dbd2c1a0bee0b425aeb4ad233c3c329008389e24e525279",
+          "thumbnail": "products/previews/BC_ALX-5005.jpg",
+          "category": "Wood grain",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-5005.jpg",
+          "source_size": [
+            2049,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-5007_1",
+          "name": "ALX-5007_1",
+          "path": "products/textures/wood/BC_ALX-5007_1.jpg",
+          "sha256": "ab9c6de2bbb01b26f332db945244b54ac9de7981a33bc1267b5faf6a7e59a401",
+          "thumbnail": "products/previews/BC_ALX-5007_1.jpg",
+          "category": "Wood grain",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-5007_1.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-5010_1",
+          "name": "ALX-5010_1",
+          "path": "products/textures/wood/BC_ALX-5010_1.jpg",
+          "sha256": "9f64e2cc732b9fce60e4ef594d2b106d6d708ea8007c0441e6fda9a992ececc1",
+          "thumbnail": "products/previews/BC_ALX-5010_1.jpg",
+          "category": "Wood grain",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-5010_1.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-5011_1",
+          "name": "ALX-5011_1",
+          "path": "products/textures/wood/BC_ALX-5011_1.jpg",
+          "sha256": "a665238ea3a4c1db6e49620fea9a6616c1f15bf3828ad6e2d97c9cc29f2eee81",
+          "thumbnail": "products/previews/BC_ALX-5011_1.jpg",
+          "category": "Wood grain",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-5011_1.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-5012",
+          "name": "ALX-5012",
+          "path": "products/textures/wood/BC_ALX-5012.jpg",
+          "sha256": "63ac1cd546bc915582ba90c9563a28c00191faee0249249c0e48848287e42bf5",
+          "thumbnail": "products/previews/BC_ALX-5012.jpg",
+          "category": "Wood grain",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-5012.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-5014",
+          "name": "ALX-5014",
+          "path": "products/textures/wood/BC_ALX-5014.jpg",
+          "sha256": "4ad0a63553279b1d4ba41b007792f1e7a22a197084c698844b3b0c28ebf21674",
+          "thumbnail": "products/previews/BC_ALX-5014.jpg",
+          "category": "Wood grain",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-5014.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-5015_1",
+          "name": "ALX-5015_1",
+          "path": "products/textures/wood/BC_ALX-5015_1.jpg",
+          "sha256": "2edd59f3b065e6d55eeb2010779292865f1a617556ddaa38a03000cd52c0c45f",
+          "thumbnail": "products/previews/BC_ALX-5015_1.jpg",
+          "category": "Wood grain",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-5015_1.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-5016_1",
+          "name": "ALX-5016_1",
+          "path": "products/textures/wood/BC_ALX-5016_1.jpg",
+          "sha256": "5380d5150c7266345f96c7d8dfdcb3e404a68fa80cf0542042d8b2ecfd8eb020",
+          "thumbnail": "products/previews/BC_ALX-5016_1.jpg",
+          "category": "Wood grain",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-5016_1.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-5017",
+          "name": "ALX-5017",
+          "path": "products/textures/wood/BC_ALX-5017.jpg",
+          "sha256": "9125c0f3ae4a86422f16130115cf3fd05bb77b074820a84b66a71c0793687eff",
+          "thumbnail": "products/previews/BC_ALX-5017.jpg",
+          "category": "Wood grain",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-5017.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-5019_1",
+          "name": "ALX-5019_1",
+          "path": "products/textures/wood/BC_ALX-5019_1.jpg",
+          "sha256": "1da1ce36657bd320346f9195d4837c8bebb37823e247b34fb85fc65343eae538",
+          "thumbnail": "products/previews/BC_ALX-5019_1.jpg",
+          "category": "Wood grain",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-5019_1.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        }
+      ],
+      "marble": [],
+      "acp": [
+        {
+          "id": "T25_ALW-5063",
+          "name": "ALW-5063",
+          "path": "products/textures/acp/BC_ALW-5063.jpg",
+          "sha256": "acdd2da8aa5304d66489e5c01e17cbb5ed88b56c8708e8e16c96ba6b4dbceff6",
+          "thumbnail": "products/previews/BC_ALW-5063.jpg",
+          "category": "Solid / metallic-look panels",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALW-5063.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALW-5064",
+          "name": "ALW-5064",
+          "path": "products/textures/acp/BC_ALW-5064.jpg",
+          "sha256": "dc633bc8e66c19d80f7a7fa95eceeeaf8bd6d37baa6973dc24896c282f6dc0d3",
+          "thumbnail": "products/previews/BC_ALW-5064.jpg",
+          "category": "Solid / metallic-look panels",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALW-5064.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-02",
+          "name": "ALX-02",
+          "path": "products/textures/acp/BC_ALX-02.jpg",
+          "sha256": "67f23b9f038c71171b63a1de02e2b1fa385d040ac5c55bd0a06e68944aa270c9",
+          "thumbnail": "products/previews/BC_ALX-02.jpg",
+          "category": "Solid / metallic-look panels",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-02.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-07",
+          "name": "ALX-07",
+          "path": "products/textures/acp/BC_ALX-07.jpg",
+          "sha256": "3b81fc04c4f83c65afadcc593d0384ac64c3029183737b51983ccd1a5af7bd8c",
+          "thumbnail": "products/previews/BC_ALX-07.jpg",
+          "category": "Solid / metallic-look panels",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-07.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-08",
+          "name": "ALX-08",
+          "path": "products/textures/acp/BC_ALX-08.jpg",
+          "sha256": "fed05d81ddb10726d86f4af6434fe2bbe8e118216a2808152252819f802b1629",
+          "thumbnail": "products/previews/BC_ALX-08.jpg",
+          "category": "Solid / metallic-look panels",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-08.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-09",
+          "name": "ALX-09",
+          "path": "products/textures/acp/BC_ALX-09.jpg",
+          "sha256": "57266237784f4163d4385eacc0be9074838b2c01c4c43a73ac71bff056c09e99",
+          "thumbnail": "products/previews/BC_ALX-09.jpg",
+          "category": "Solid / metallic-look panels",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-09.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-12",
+          "name": "ALX-12",
+          "path": "products/textures/acp/BC_ALX-12.jpg",
+          "sha256": "373209a39a69989c7509eec5b4a932959f2799d36770e59e0711f43aea668576",
+          "thumbnail": "products/previews/BC_ALX-12.jpg",
+          "category": "Solid / metallic-look panels",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-12.jpg",
+          "source_size": [
+            1332,
+            2664
+          ]
+        },
+        {
+          "id": "T25_ALX-14",
+          "name": "ALX-14",
+          "path": "products/textures/acp/BC_ALX-14.jpg",
+          "sha256": "6bc14136acf7aafc70b9eac8adc01d9d88effb90fe9154543a9a7cf5c66e2feb",
+          "thumbnail": "products/previews/BC_ALX-14.jpg",
+          "category": "Solid / metallic-look panels",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-14.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-15_2",
+          "name": "ALX-15_2",
+          "path": "products/textures/acp/BC_ALX-15_2.jpg",
+          "sha256": "4709db000c50d86f94ae341be8069e34995853177e1d1616af6ce8aae27de731",
+          "thumbnail": "products/previews/BC_ALX-15_2.jpg",
+          "category": "Solid / metallic-look panels",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-15_2.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-17_2",
+          "name": "ALX-17_2",
+          "path": "products/textures/acp/BC_ALX-17_2.jpg",
+          "sha256": "fb4aab90169879d83a7b216ef5e1763f4634805952640ee416adf2e9e96e5507",
+          "thumbnail": "products/previews/BC_ALX-17_2.jpg",
+          "category": "Solid / metallic-look panels",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-17_2.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-19_2",
+          "name": "ALX-19_2",
+          "path": "products/textures/acp/BC_ALX-19_2.jpg",
+          "sha256": "d1286e17b6124e4b8dd2b095845cabf876f8f8d2e4f4a6b8e42a43ac56e784a8",
+          "thumbnail": "products/previews/BC_ALX-19_2.jpg",
+          "category": "Solid / metallic-look panels",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-19_2.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-22_2",
+          "name": "ALX-22_2",
+          "path": "products/textures/acp/BC_ALX-22_2.jpg",
+          "sha256": "e548258ee731d0d60ed01f877ef7356f295a317405ee07f9e5b09aa5f61fde22",
+          "thumbnail": "products/previews/BC_ALX-22_2.jpg",
+          "category": "Solid / metallic-look panels",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-22_2.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-24_1",
+          "name": "ALX-24_1",
+          "path": "products/textures/acp/BC_ALX-24_1.jpg",
+          "sha256": "244359ffb124f5c7d80800a64d36d9da56a31948cd3f2b24c73e707e9acbb10b",
+          "thumbnail": "products/previews/BC_ALX-24_1.jpg",
+          "category": "Solid / metallic-look panels",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-24_1.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-26",
+          "name": "ALX-26",
+          "path": "products/textures/acp/BC_ALX-26.jpg",
+          "sha256": "9d473d1bd0dac0dd83aef037af70bf8e03bf98f500bdf573e9286dbd928a30c4",
+          "thumbnail": "products/previews/BC_ALX-26.jpg",
+          "category": "Solid / metallic-look panels",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-26.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-27",
+          "name": "ALX-27",
+          "path": "products/textures/acp/BC_ALX-27.jpg",
+          "sha256": "fa7e6b0a1d4c665858af1947e890d68852fda5d7b4a5028b1cf37635ca8f2d97",
+          "thumbnail": "products/previews/BC_ALX-27.jpg",
+          "category": "Solid / metallic-look panels",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-27.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-28_1",
+          "name": "ALX-28_1",
+          "path": "products/textures/acp/BC_ALX-28_1.jpg",
+          "sha256": "ebc9929e66bb7341c8e6ee11f78ee32538a28e39e81e27c56c4aa364a93f3424",
+          "thumbnail": "products/previews/BC_ALX-28_1.jpg",
+          "category": "Solid / metallic-look panels",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-28_1.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-30",
+          "name": "ALX-30",
+          "path": "products/textures/acp/BC_ALX-30.jpg",
+          "sha256": "f1efb063858c84ff2c264a337d6631df2ada33c20cc159f0b9fe539f5e5edd77",
+          "thumbnail": "products/previews/BC_ALX-30.jpg",
+          "category": "Solid / metallic-look panels",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-30.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-31_1_1",
+          "name": "ALX-31_1_1",
+          "path": "products/textures/acp/BC_ALX-31_1_1.jpg",
+          "sha256": "9e89269d63ec57d89f15a47c5949214c93945e953bd00d40c23b39205bb8ba1f",
+          "thumbnail": "products/previews/BC_ALX-31_1_1.jpg",
+          "category": "Solid / metallic-look panels",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-31_1_1.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-32",
+          "name": "ALX-32",
+          "path": "products/textures/acp/BC_ALX-32.jpg",
+          "sha256": "7d5fe105e7b7ade3186cbcaf1d89cb33a5a0e24914e331d225bf852a4735a39a",
+          "thumbnail": "products/previews/BC_ALX-32.jpg",
+          "category": "Solid / metallic-look panels",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-32.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-41",
+          "name": "ALX-41",
+          "path": "products/textures/acp/BC_ALX-41.jpg",
+          "sha256": "0a1cb079737efa376cc98738012fea6e09a20db57848237df9636b75b7fe3c40",
+          "thumbnail": "products/previews/BC_ALX-41.jpg",
+          "category": "Solid / metallic-look panels",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-41.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-42_1",
+          "name": "ALX-42_1",
+          "path": "products/textures/acp/BC_ALX-42_1.jpg",
+          "sha256": "3a1b3ecd56b3d11e86d09841788e39cfc73e9efc55573f61e8a90ad662e20990",
+          "thumbnail": "products/previews/BC_ALX-42_1.jpg",
+          "category": "Solid / metallic-look panels",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-42_1.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-43_1",
+          "name": "ALX-43_1",
+          "path": "products/textures/acp/BC_ALX-43_1.jpg",
+          "sha256": "01bfcc4bf5c6aa2c143b4db1fe33a98da307157aa2379bf125d341ab13a3e6da",
+          "thumbnail": "products/previews/BC_ALX-43_1.jpg",
+          "category": "Solid / metallic-look panels",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-43_1.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-45",
+          "name": "ALX-45",
+          "path": "products/textures/acp/BC_ALX-45.jpg",
+          "sha256": "ab7790c9880d3d9dd4a795334aed6438242e4bf7710f4d0d43998d1efbe9675a",
+          "thumbnail": "products/previews/BC_ALX-45.jpg",
+          "category": "Solid / metallic-look panels",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-45.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-46",
+          "name": "ALX-46",
+          "path": "products/textures/acp/BC_ALX-46.jpg",
+          "sha256": "1cf76f72f6613370a08c0c74363c2e652b94c9f94b39286f3bcb9a6bafb75704",
+          "thumbnail": "products/previews/BC_ALX-46.jpg",
+          "category": "Solid / metallic-look panels",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-46.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-47",
+          "name": "ALX-47",
+          "path": "products/textures/acp/BC_ALX-47.jpg",
+          "sha256": "2b1b7f4faa873013f849d7827effe878d0de30e32ffee2925cb86e2eedec7c66",
+          "thumbnail": "products/previews/BC_ALX-47.jpg",
+          "category": "Solid / metallic-look panels",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-47.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-48",
+          "name": "ALX-48",
+          "path": "products/textures/acp/BC_ALX-48.jpg",
+          "sha256": "9ef6add14296cf3cc49c9ca0db07a36cebcc5d05789c1326dcaab57930c0c4ae",
+          "thumbnail": "products/previews/BC_ALX-48.jpg",
+          "category": "Solid / metallic-look panels",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-48.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-49",
+          "name": "ALX-49",
+          "path": "products/textures/acp/BC_ALX-49.jpg",
+          "sha256": "61e97a6223a492425c8088c1e4aab6e5f4932c9c0b6ddbbb24acd2905e876f08",
+          "thumbnail": "products/previews/BC_ALX-49.jpg",
+          "category": "Solid / metallic-look panels",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-49.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-53_1",
+          "name": "ALX-53_1",
+          "path": "products/textures/acp/BC_ALX-53_1.jpg",
+          "sha256": "9c093532af65d2a572af5cdb8da752fb7f0d4a76fae2fe3bfb993686b9e560a9",
+          "thumbnail": "products/previews/BC_ALX-53_1.jpg",
+          "category": "Solid / metallic-look panels",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-53_1.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-54_1",
+          "name": "ALX-54_1",
+          "path": "products/textures/acp/BC_ALX-54_1.jpg",
+          "sha256": "36e56e8220947b0e47e9ed6616a59579d4e11821be15969844e2670f5e1b0fec",
+          "thumbnail": "products/previews/BC_ALX-54_1.jpg",
+          "category": "Solid / metallic-look panels",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-54_1.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-57_1",
+          "name": "ALX-57_1",
+          "path": "products/textures/acp/BC_ALX-57_1.jpg",
+          "sha256": "4b3919a40294c2419ae4e5a74dcc4bcf30a60519c81a7bee45531bb24400dc00",
+          "thumbnail": "products/previews/BC_ALX-57_1.jpg",
+          "category": "Solid / metallic-look panels",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-57_1.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-62_1_1",
+          "name": "ALX-62_1_1",
+          "path": "products/textures/acp/BC_ALX-62_1_1.jpg",
+          "sha256": "27fda967213194743f83450790ab043bf474261b2b377b0d5ca7a0faf12079e1",
+          "thumbnail": "products/previews/BC_ALX-62_1_1.jpg",
+          "category": "Solid / metallic-look panels",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-62_1_1.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-65_1",
+          "name": "ALX-65_1",
+          "path": "products/textures/acp/BC_ALX-65_1.jpg",
+          "sha256": "843083ec417f2dd142f87c1e911647fac31781c2f65909da3c64ff31a27e2a7f",
+          "thumbnail": "products/previews/BC_ALX-65_1.jpg",
+          "category": "Solid / metallic-look panels",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-65_1.jpg",
+          "source_size": [
+            985,
+            1971
+          ]
+        },
+        {
+          "id": "T25_ALX-70_1",
+          "name": "ALX-70_1",
+          "path": "products/textures/acp/BC_ALX-70_1.jpg",
+          "sha256": "dd28c8a08dd456a975840ce71a43c0a1abebf1fb5bb8fd05b7e9f522d50a3d5d",
+          "thumbnail": "products/previews/BC_ALX-70_1.jpg",
+          "category": "Solid / metallic-look panels",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-70_1.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        },
+        {
+          "id": "T25_ALX-71_2",
+          "name": "ALX-71_2",
+          "path": "products/textures/acp/BC_ALX-71_2.jpg",
+          "sha256": "b7d2677d2f9c4d2103dac078347ef48d8644da20d16d1befb595352218e0b517",
+          "thumbnail": "products/previews/BC_ALX-71_2.jpg",
+          "category": "Solid / metallic-look panels",
+          "classification": "visual appearance; physical substrate/finish not manufacturer-verified",
+          "source_file": "textures/BC_ALX-71_2.jpg",
+          "source_size": [
+            2048,
+            4096
+          ]
+        }
+      ]
+    }
