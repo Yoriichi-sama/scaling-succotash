@@ -1,0 +1,4 @@
+Generating left arc, attempt 1: 768x480, 65 frames
+Generating right arc, attempt 1: 768x480, 65 frames
+Rendering screened arcs at 24 FPS
+{"inference": "simulated with moving synthetic fixture", "elapsed": 20.9, "framing": {"width": 768, "height": 480, "original_size": [384, 240], "content_box": [0, 0, 768, 480], "padding_fraction": 0.0, "method": "aspect-fit-edge-pad-v1"}, "final_screen": {"status": "PASSED", "reasons": [], "center_mae": 0.01251977658739277, "endpoint_mae": 0.15586782717237285}, "delivery": {"codec": "h264", "pixel_format": "yuv420p", "width": 768, "height": 480, "fps": 24.0, "frames": 381, "duration": 15.875}}

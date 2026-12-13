@@ -1,0 +1,48 @@
+HISTORICAL RELEASE NOTE — retained for older saved projects.
+For new V18 projects, use README.md and RUNPOD_SETUP.md.
+
+CONSTRUCTION CLEANUP + NO LOGOS — BUILD 2026.10.16.2
+
+Complete repository: elevation-studio-cleanup.zip
+Update from the preceding material-fix release: cleanup-no-logo-update.zip
+
+CHANGES
+- Remove temporary wooden/bamboo props, shuttering planks, scaffolding,
+  ladders, loose materials and protruding steel rods/rebar in cleanup.
+- Remove drawn markings and photo overlays, including location stamps.
+- Preserve permanent columns, beams, slabs, walls, stairs, railings, openings
+  and the original building view. The old reinforcement-preservation phrase
+  was contradictory and has been removed.
+- No logos, brand marks or watermarks in new design/material prompts.
+  Shop-name/nameplate text remains optional and starts blank in the website
+  and CLI. A name explicitly saved in an older project remains plain text.
+- New rounds rerun cleanup from the original if the saved cleanup prompt is
+  missing or different. Later rounds reuse verified cleanup with matching
+  instructions. Earlier designs, materials, reports and videos stay saved.
+
+EXACT CLEANUP PROMPT
+Central building only. Remove surrounding buildings, people, trees, vegetation, vehicles, debris, garbage, tools, loose construction materials, scaffolding, temporary wooden/bamboo props, shuttering planks, ladders and loose wires. Remove protruding steel rods/rebar from roof, beam and slab edges. Remove logos, drawn markings and photo overlays. Preserve permanent columns, beams, slabs, walls, stairs, railings and openings. Restore clean ground and sky. Keep the building structure, size, openings and camera angle unchanged; no zoom or crop. No facade redesign.
+
+UPDATE AN EXISTING POD
+Wait for current generation to finish, then stop run.sh with Ctrl+C.
+Upload cleanup-no-logo-update.zip to /workspace, then:
+  cd /elevation-studio-pod
+  unzip -o /workspace/cleanup-no-logo-update.zip -d .
+  cat VERSION
+  bash run.sh
+
+If installed under /workspace/elevation-studio-pod, use that directory instead.
+No model/dependency download is needed for the preceding working BF16 release.
+For older installations, use the full ZIP and follow UPDATE_HERE.txt.
+Fresh Pod setup/start/run instructions are in NEW_POD_SETUP.txt.
+
+Reload the website and click Generate 2 new designs on an existing project,
+or upload the original as a new project. This applies the new cleanup prompt.
+Resume intentionally keeps already-saved prompts and completed images.
+The existing .env, model weights and user projects are not in these archives.
+
+VERIFICATION
+142 automated tests passed, including no default brand name and an older
+cleanup rerun from the original while keeping the parent project unchanged.
+Model calls were simulated. GPU cleanup and visual preservation have not
+been verified locally; prompt instructions cannot guarantee every edit.

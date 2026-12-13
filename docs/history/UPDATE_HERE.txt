@@ -1,0 +1,10 @@
+V18 UPDATE
+
+The separate elevation-studio-v18-update.zip contains apply_update.py and the changed files.
+Stop your web/CLI and ComfyUI jobs first.
+Extract the update beside your repository, then run:
+  python3 elevation-studio-v18-update/apply_update.py /elevation-studio-pod
+
+Use your actual repo path. The updater backs up changes, verifies checksums, and preserves
+.env, products, models and projects. Run bash setup.sh again, then restart start.sh and run.sh.
+See RUNPOD_SETUP.md for preflight and complete instructions. Existing projects retain old workflows.

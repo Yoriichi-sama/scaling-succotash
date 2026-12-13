@@ -1,0 +1,32 @@
+HISTORICAL RELEASE NOTE — retained for older saved projects.
+For new V18 projects, use README.md and RUNPOD_SETUP.md.
+
+RUNTIME CACHE RESET — 2026.10.16.3
+
+Existing workflow full ZIP: elevation-studio-cache-reset.zip
+Update over elevation-studio-cleanup.zip: cache-reset-update.zip
+Separate 2511-cleanup / 2.1-direct repo: elevation-studio-direct21.zip
+
+Wait until generation finishes. Stop BOTH run.sh and start.sh with Ctrl+C.
+Upload cache-reset-update.zip to /workspace, then in your existing app folder:
+  cd /elevation-studio-pod
+  unzip -o /workspace/cache-reset-update.zip -d .
+
+Terminal 1 (must restart to activate --cache-none):
+  bash start.sh
+Terminal 2 (after the image engine is ready):
+  cd /elevation-studio-pod
+  bash run.sh
+
+If the app is under /workspace/elevation-studio-pod, use that directory instead.
+No new model download is needed for a working BF16 installation.
+Use Generate 2 new designs to use the new no-border prompt. Resume keeps
+saved images/settings and is not a fresh generation.
+
+Each new submitted job requests idle-engine memory release before and after.
+Qwen 2.1 reference cache stays off; ComfyUI node cache is disabled at startup.
+This can be slower. Runtime release requests do not delete any files.
+Manual reset while idle: bash clear_cache.sh
+Full process reset: stop start.sh and start it again after jobs finish.
+
+See CACHE_AND_DIRECT_REPORT.md. Cache was not proven to cause the poor designs.

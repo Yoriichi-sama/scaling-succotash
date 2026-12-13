@@ -1,0 +1,30 @@
+HISTORICAL RELEASE NOTE — retained for older saved projects.
+For new V18 projects, use README.md and RUNPOD_SETUP.md.
+
+BUILDING STRUCTURE AND CAMERA ANGLE — 16 OCTOBER 2026
+
+Cleanup retains the central building and permanent parts (25 steps).
+Temporary wooden/bamboo props, shuttering, scaffolding and protruding steel
+rods/rebar are removed. Permanent columns, beams, slabs, walls, stairs,
+railings and openings are preserved. No logos or overlays are requested.
+New design rounds rerun outdated cleanup from the original photo; current
+verified cleanup is reused. Previous rounds remain saved.
+Both 2511 designs reference the SAME cleaned photo independently (40 steps,
+full denoising). The short positive prompt names the building type and theme,
+asks for a complete buildable finish, and retains the structure and viewpoint.
+
+Qwen 2.1 BF16 references the corresponding design as image1 and the products
+as subsequent images. It uses the native encoder's empty latent on image1's
+canvas, 40 Euler/simple steps, CFG 1, denoise 1.0. No 0.60 source-latent shortcut.
+Reference KV cache is off to exclude it during troubleshooting, not because a
+cache bug has been proven. This can be slower. Resume retains old settings.
+
+The entire photo is resized proportionally and temporarily edge-padded.
+Exports remove only the padding and restore original oriented dimensions.
+Unexpected canvases fail. Upscaling does not add detail. Keep model/ and
+state/ for resume. Both designs and final material images remain saved.
+
+No additional architecture-preserving LoRA was verified. Prompt/reference
+conditioning does not guarantee geometry preservation. Compare openings,
+shape and camera position with cleanup. Full denoising gives more editing
+freedom, so this comparison remains essential. Video alone requests movement.

@@ -1,0 +1,259 @@
+{
+  "design_screen": {
+    "random": "FAILED",
+    "black": "FAILED",
+    "white": "FAILED",
+    "mirror": "FAILED",
+    "shift": "FAILED",
+    "copy": "FAILED"
+  },
+  "wrong_places": {
+    "facade_changed_pixels": 0,
+    "status": "REVIEW_REQUIRED",
+    "warnings": [
+      "Check solid colour sheets and marble panels and wood panels. At least one expected area lacks a distinct change towards its swatch. Similar colours or shadows can hide a match. Compare with the saved base design."
+    ],
+    "wood_boxes": 0,
+    "checks": {
+      "wood": {
+        "region_checks": [],
+        "outer_band_only": true,
+        "evidence": "inconclusive",
+        "largest_patch_px": 1024,
+        "minimum_patch_px": 157,
+        "sample_size": [
+          512,
+          384
+        ],
+        "product_id": "wood",
+        "sku_verified": false
+      },
+      "marble": {
+        "region_checks": [],
+        "outer_band_only": true,
+        "evidence": "inconclusive",
+        "largest_patch_px": 1024,
+        "minimum_patch_px": 157,
+        "sample_size": [
+          512,
+          384
+        ],
+        "product_id": "marble",
+        "sku_verified": false
+      },
+      "acp": {
+        "region_checks": [],
+        "outer_band_only": true,
+        "evidence": "inconclusive",
+        "largest_patch_px": 1024,
+        "minimum_patch_px": 157,
+        "sample_size": [
+          512,
+          384
+        ],
+        "product_id": "acp",
+        "sku_verified": false
+      }
+    }
+  },
+  "bad_engine_outputs": {
+    "graphs": 3,
+    "status": "failed",
+    "error": "One or more 2511 designs failed acceptance checks before material application: Design 1 failed acceptance: Blank black or white design; Design 2 failed acceptance: Blank black or white design",
+    "ready": false,
+    "zip": false,
+    "blocked": [
+      "1",
+      "2"
+    ],
+    "material": "pending",
+    "acceptance": [
+      "FAILED",
+      "FAILED"
+    ]
+  },
+  "retry_cost": {
+    "injected": "ComfyUI execution failed: [\"out of memory\"]",
+    "actual_seed": 669858508097358744,
+    "fingerprinted_seed": 669858508097358744,
+    "verified_after_retry": true,
+    "jobs_before": 6,
+    "jobs_after": 6
+  },
+  "all_none": {
+    "graphs": 5,
+    "ready": true,
+    "material": "completed",
+    "marked_unchanged": [
+      1,
+      2
+    ],
+    "actual_identical": [
+      true,
+      true
+    ],
+    "zip": true
+  },
+  "deleted_live_catalogue": {
+    "saved_zip_available": true,
+    "regeneration_error": "Missing or ambiguous catalogue source for wood wood1",
+    "jobs": 5
+  },
+  "bad_swatch": {
+    "visible": [
+      "acp1"
+    ],
+    "error": "Unknown solid colour SKU: bad",
+    "graphs": 0
+  },
+  "changed_base": {
+    "exposed_before": false,
+    "regen_enabled": false,
+    "after_error": "Saved design changed. Generate a fresh pair.",
+    "jobs": 5,
+    "after_ready": false,
+    "after_zip": false,
+    "exposed_after": false
+  },
+  "changed_model_base": {
+    "error": "Saved model design changed. Generate a fresh pair.",
+    "jobs": 5,
+    "ready": true,
+    "zip": false,
+    "altered_uploaded": false,
+    "original_raw_hash_ok": false
+  },
+  "stale_reference": {
+    "snapshot_ready": true,
+    "old_archive": true,
+    "new_archive_error": "Saved material reference changed. Regenerate before exporting."
+  },
+  "mixed_case": {
+    "before": [
+      [
+        "wood1",
+        "acp10",
+        "marble10"
+      ],
+      [
+        "wood1",
+        "acp10",
+        "marble10"
+      ]
+    ],
+    "after": [
+      [
+        "wood1",
+        "acp1",
+        "marble10"
+      ],
+      [
+        "wood1",
+        "acp1",
+        "marble10"
+      ]
+    ],
+    "graphs": 7
+  },
+  "existing_checkpoint": {
+    "accepted": 0,
+    "reason": "Invalid or truncated checkpoint qwen_image_edit_2511_bf16.safetensors. Replace this file and retry."
+  },
+  "preview_collision": {
+    "oak": [
+      [
+        255,
+        0,
+        0
+      ]
+    ],
+    "oak_2": [
+      [
+        0,
+        0,
+        255
+      ]
+    ]
+  },
+  "catalog_choices": {
+    "wood": [],
+    "all": [],
+    "exact": [],
+    "mixed": []
+  },
+  "zip_failure": {
+    "initial_revision": 1,
+    "failed_status": "failed",
+    "still_ready": true,
+    "zip_after_failure": false,
+    "revision_after_failure": 2,
+    "jobs_at_failure": 6,
+    "jobs_after_resume": 6,
+    "last_revision": 2,
+    "last_zip": true
+  },
+  "malformed_control": {
+    "unknown_key_accepted": false,
+    "jobs": 0,
+    "reason": "Choose one product per finish"
+  },
+  "interrupted_review": {
+    "ready_before": true,
+    "old_zip": false,
+    "ready": true,
+    "after_zip": true,
+    "status": "review_required",
+    "issues": "Quality report missing, changed or inconsistent. Review the saved candidate."
+  },
+  "all_none_no_engine": {
+    "status": "complete",
+    "error": "",
+    "jobs": 5
+  },
+  "unrelated_sheet_seed_sweep": {
+    "failed_seeds": [],
+    "seeds": 20,
+    "after_repair": [],
+    "submitted": 0
+  },
+  "blind_spot_round_trip": {
+    "graphs": 5,
+    "ready": true,
+    "zip": true,
+    "review": "review_required",
+    "warnings": [
+      "Design 1 \u2014 Check solid colour sheets and marble panels and wood panels. At least one expected area lacks a distinct change towards its swatch. Similar colours or shadows can hide a match. Compare with the saved base design.",
+      "Design 2 \u2014 Check solid colour sheets and marble panels and wood panels. At least one expected area lacks a distinct change towards its swatch. Similar colours or shadows can hide a match. Compare with the saved base design."
+    ],
+    "regions": [
+      {
+        "total": 768,
+        "below_top_third": 0,
+        "size": [
+          160,
+          192
+        ]
+      },
+      {
+        "total": 768,
+        "below_top_third": 0,
+        "size": [
+          160,
+          192
+        ]
+      }
+    ],
+    "checks": {
+      "1": {
+        "wood": "inconclusive",
+        "acp": "inconclusive",
+        "marble": "inconclusive"
+      },
+      "2": {
+        "wood": "inconclusive",
+        "acp": "inconclusive",
+        "marble": "inconclusive"
+      }
+    }
+  }
+}

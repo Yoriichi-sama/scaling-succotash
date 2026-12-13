@@ -1,0 +1,17 @@
+HISTORICAL RELEASE NOTE — retained for older saved projects.
+For new V18 projects, use README.md and RUNPOD_SETUP.md.
+
+DESIGN PROMPT — 16 OCTOBER 2026
+
+First generate a front elevation for the chosen building type and theme.
+No specific material layout is prescribed in this first prompt.
+Explicit colour, finish and plain name text are appended when selected.
+Name text is blank by default. All new image passes prohibit logos and brand marks.
+
+Example:
+Create a front elevation design for this residential independent house in a modern theme. Finish all visible facade surfaces as one coherent, buildable design. Keep the building structure, size, openings and camera angle unchanged; no zoom or crop. Edit this photo directly; no picture frame, border or added scenery. No logos, brand marks or watermarks.
+
+The 2.1 BF16 pass then applies product references within existing accents.
+It can place marble on a suitable existing surface even without a pre-existing stone accent. Most walls stay painted; retain ACP. No coverage quotas or added panels.
+Both original designs and both final material versions are saved separately.
+See SAVED_DESIGNS.txt for display, download and update instructions.

@@ -1,0 +1,19 @@
+Validation for Auto / SKU / None and two camera arcs
+
+PASSED: 18 focused Python tests (material choices, reference image replacement,
+paint-only graph and quotation, camera-motion screening, bounded retries/resume,
+real FFmpeg four-leg encoding and return alignment, native and Lightning video
+encoding/resume, dependency syntax).
+PASSED: Browser selector JavaScript checks: default Auto, mixed choices, all None,
+form reset to Auto. node --check also passed.
+PASSED: Python compileall for the repository.
+
+Test host: Windows, Python 3.11. Tests used a local Windows locking adapter for
+the Linux-only fcntl import; production code still targets Linux/RunPod.
+Video motion tests used synthetic encoded clips; inference was mocked.
+The full original Linux integration suite could not run here because scipy was
+unavailable. Its changed WAN tests were updated for the new two-clip behavior.
+Qwen and WAN GPU inference, actual arc adherence, texture fidelity and geometry
+preservation still require a Pod smoke test with a real building image.
+The Docker image was not built or deployed here. Container restart/removal cannot
+be diagnosed from exit codes alone; startup fixes do not confirm its root cause.

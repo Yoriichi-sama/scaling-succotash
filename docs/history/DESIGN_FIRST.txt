@@ -1,0 +1,9 @@
+HISTORICAL RELEASE NOTE — retained for older saved projects.
+For new V18 projects, use README.md and RUNPOD_SETUP.md.
+
+CURRENT WORKFLOW
+
+See WEB_STUDIO.txt and DESIGN_BALANCE.txt. New projects use two 2511 designs
+with paint and ACP, followed by Qwen 2.1 BF16 product accents. The website
+handles upload, questions, progress, results and video. Old projects retain
+their saved workflows.

@@ -1,0 +1,19 @@
+V22 R6 — Independent material comparison selection
+
+Open a project with a saved 2511 base design. In Compare material combinations,
+choose the base, seed, and exact catalog SKUs in Wood, ACP, and Marble. Set
+unused categories to None. One selection produces one test; two selections
+produce each single plus their combination; three selections produce the original
+six R5 tests. ACP + Marble is supported when those two are selected.
+No production material regeneration or new 2511 inference is needed.
+One SKU per family. The installed catalog must contain real source swatches.
+Existing production selections and outputs are not modified by comparison.
+
+Build from this directory:
+docker build --platform linux/amd64 -t neuraapp/elevation-studio:v22-r6 .
+docker push neuraapp/elevation-studio:v22-r6
+Use the existing RunPod endpoint and environment. Refresh the browser after the
+new image starts. No new env vars. Existing catalog provisioning still required.
+
+46 targeted tests passed (including 7 new tests). JS syntax and Python compile
+checks passed. Docker, actual GPU inference, and live browser rendering untested.

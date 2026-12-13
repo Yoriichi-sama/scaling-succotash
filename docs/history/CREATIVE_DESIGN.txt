@@ -1,0 +1,9 @@
+HISTORICAL RELEASE NOTE — retained for older saved projects.
+For new V18 projects, use README.md and RUNPOD_SETUP.md.
+
+CURRENT CREATIVE DESIGN WORKFLOW — 12 OCTOBER 2026
+
+See DESIGN_BALANCE.txt for the exact prompts and active sampling settings.
+Two 2511 designs are generated independently from the cleaned photo. Each
+then receives its own random product combination through Qwen Image 2.1 BF16.
+Use Generate 2 new designs for another saved round; use Resume for failed jobs.

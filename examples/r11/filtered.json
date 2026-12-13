@@ -1,0 +1,23 @@
+{
+  "mode": "projection",
+  "base_sha256": "7391786927ea499d8488253f7e11d709ebb64d934f5e2b0822c54cc4f4c7b765",
+  "surface_map_sha256": "ac6b4b5048e7060ee74ef2045077792606b48011ab1bd642fc75e10bc9556171",
+  "sources": {
+    "wood": "c3389e825bb0d1a179038f2529bc735540ec15dbbea9628c5abf9ec03f8d2170",
+    "acp": "8a0868e54f54d2c5b2ce11e6995986666d25606f701a0bef73f50652d84d0e10"
+  },
+  "coverage_pixels": {
+    "wood": 11123,
+    "acp": 3011
+  },
+  "registration_outlier_fraction": {},
+  "changed_pixels": {
+    "wood": 11123,
+    "acp": 3011
+  },
+  "protected_pixels_changed": 0,
+  "outside_edit_pixels_changed": 0,
+  "output_sha256": "70f19cdc0fa6a8f2823b2aac7f09b1b70dc4d5c6863ea9148cfee3c61db42685",
+  "quality": "unverified_candidate",
+  "limitation": "User-supplied region accuracy and candidate alignment are not verified. Projection shading and repeat scale are approximate."
+}

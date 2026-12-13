@@ -1,0 +1,9 @@
+[ALEX PROBE] starting app=57890 health=57891 arch=AMD64
+[ALEX PROBE] ready
+scripts/runpod_probe.py PASS on separate application and health ports
+[ALEX] Python entrypoint running. Importing Studio...
+[ALEX] Version 2026.12.13.v22-r17-github mode=http
+[ALEX] HTTP boot. PORT=57899 PORT_HEALTH=57900 probe=/ping
+[ALEX] Session 5ab168ad76 project storage=unverified
+[ALEX] HTTP ready. Engine idle. No checkpoint loading until a generation request.
+serverless_handler.py PASS on separate application and health ports

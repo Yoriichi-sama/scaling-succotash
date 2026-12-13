@@ -1,0 +1,23 @@
+HISTORICAL RELEASE NOTE — retained for older saved projects.
+For new V18 projects, use README.md and RUNPOD_SETUP.md.
+
+ALEX WEB STUDIO — 16 OCTOBER 2026
+
+Follow NEW_POD_SETUP.txt for the complete elevation-studio-cache-reset.zip.
+Follow UPDATE_HERE.txt for an existing Pod.
+
+Run bash run.sh, then open the printed private link. Upload the original photo
+and answer the questionnaire on the website. View two designs and automatic
+material reports; choose a design and camera motion for a 9/12/15 second video.
+Download images, reports and video ZIPs from the result page.
+
+Generate 2 new designs creates another saved round. It reruns cleanup from
+the original when cleanup instructions changed; otherwise it reuses cleanup.
+Shop-name text is optional and blank by default. No logos are requested.
+Refresh automatic report applies the latest report checks without regenerating
+images. Material areas appear in m2/ft2 with cladding waste when scaling and
+structure checks pass; otherwise the reason is shown.
+
+No Node.js or frontend build step is needed. One GPU job runs at a time.
+Keep start.sh and run.sh running. Restarting changes the temporary access link;
+saved projects remain available. Use bash run.sh --cli for the terminal UI.

@@ -1,0 +1,5 @@
+FROM python:3.11-slim
+ENV PORT=80 PYTHONUNBUFFERED=1
+COPY scripts/runpod_probe.py /app/probe.py
+EXPOSE 80 8765
+ENTRYPOINT ["python","-u","/app/probe.py"]

@@ -1,0 +1,10 @@
+PASS stale project 404 recovery and 401 polling stop
+PASS alignment visibility, legacy warning, download binding and error handling
+PASS idle, active, completion, bounded failure and reconnect
+Selector checks passed: defaults, mixed choice, all None, and form reset.
+Seven initial combination buttons: selection, exclusivity and reset passed.
+PASS automatic delivery, saved selections and project transitions
+PASS HTTP errors including the old generic fallback
+PASS missing material, cold start, pending catalogue, denied access and single upload
+PASS final-only picker, no autoplay, single submission, source binding and MP4 link
+PASS searchable visual picker, two previews, Auto, exact IDs, excluded finishes and independent reapplication

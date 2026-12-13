@@ -1,0 +1,7 @@
+{
+  "repo": "Qwen/Qwen3-VL-8B-Instruct",
+  "precision": "bfloat16",
+  "purpose": "Approximate visible front-elevation material coverage",
+  "source": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct",
+  "revision_policy": "Resolve once at first setup and record the commit; reuse it thereafter."
+}

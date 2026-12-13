@@ -1,0 +1,13 @@
+V21 local validation — 2026-10-18
+213 unittest cases passed in 23.032 seconds. Includes HTTP website/API tests, independent design jobs, legacy saved batches, four-step Lightning graph, missing-LoRA rejection, 0/4/8 OOM retry, one WAN inference across encoding retry, client ZIP contents and real FFmpeg 736x544 30-FPS 167+167-frame output.
+JavaScript syntax and shell syntax checks passed.
+CUDA/WAN/RIFE inference was not run on this Mac. A100 timing, quality, memory fit and installed Pod node compatibility remain unverified. Run scripts/check_install.py and one live job after deployment.
+Safe update applied twice to a temporary V20 checkout; private .env preserved and BF16/80-step/separate mode activation verified. ZIP integrity and protected-file exclusions verified.
+
+V21.1: 8 targeted tests passed after changing design defaults to 70 and material passes to 45; verifies actual submitted graph step counts and BF16 precision.
+
+V21.3: targeted video/image regression tests include actual 25-FPS encoding and new-video archive/image preservation. GPU visual quality remains unverified.
+
+V21.4: 24 targeted tests passed, including a real 375-frame forward + 375-frame reverse encode at 25 FPS (30 seconds), context graph wiring and archive/resume behavior. GPU inference not run locally.
+
+V21.5 native correction: 97 targeted tests passed, including legacy image/material regressions, native 8-step graph preserving template CFG/shift/scheduler/encoder, sampler renumbering, frame uniqueness inspection, real 241-frame/25-FPS encoding and 482-frame reverse loop, byte-identical raw forward copies, one inference across resume and image-preserving migration. Synthetic videos only; no live WAN runtime/VRAM/visual result available.

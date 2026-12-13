@@ -1,0 +1,19 @@
+V22 R7 — Random material test buttons
+
+Open a project with a saved verified 2511 design. In Compare material combinations,
+choose the base design and seed, then click one of seven buttons: Wood, ACP,
+Marble, Wood + ACP, ACP + Marble, Marble + Wood, or Wood + Marble + ACP.
+Each click picks one random valid catalog SKU per required family, and runs exactly
+one Qwen 2.1 edit. No SKU dropdowns or manual texture uploads are required.
+Run all 7 tests picks three swatches once and reuses them across all seven cases.
+Each run is saved separately; the browser gallery displays the latest run.
+The manifest and gallery record the actual product SKUs. If a required family has
+no readable texture, the request fails before GPU inference instead of silently
+substituting or skipping it. No production output or selection is overwritten.
+
+Build from this directory:
+docker build --platform linux/amd64 -t neuraapp/elevation-studio:v22-r7 .
+docker push neuraapp/elevation-studio:v22-r7
+Use the existing RunPod endpoint and environment. No new env vars.
+56 targeted Python tests passed; JavaScript syntax and Python compile checks passed.
+Docker build, live browser rendering and actual GPU inference remain untested.

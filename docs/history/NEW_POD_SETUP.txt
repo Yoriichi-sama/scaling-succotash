@@ -1,0 +1,5 @@
+V18 NEW POD SETUP
+
+See RUNPOD_SETUP.md and START_HERE.txt. These replace earlier release-specific setup notes.
+This is the Linux A100 80 GB edition, with FP32 2511 diffusion and BF16 Qwen 2.1.
+Model weights are downloaded by setup.sh; all application files and existing products are included.

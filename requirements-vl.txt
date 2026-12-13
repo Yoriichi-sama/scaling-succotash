@@ -1,0 +1,7 @@
+transformers==4.57.1
+accelerate>=1.10,<2
+safetensors>=0.4.3
+Pillow>=10.4
+numpy>=1.26,<3
+scipy>=1.11,<2
+requests>=2.32,<3

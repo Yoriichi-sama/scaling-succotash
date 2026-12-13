@@ -1,0 +1,32 @@
+[
+  {
+    "repo": "Comfy-Org/Qwen-Image-Edit_ComfyUI",
+    "file": "split_files/diffusion_models/qwen_image_edit_2511_bf16.safetensors",
+    "folder": "diffusion_models"
+  },
+  {
+    "repo": "Comfy-Org/HunyuanVideo_1.5_repackaged",
+    "file": "split_files/text_encoders/qwen_2.5_vl_7b_fp8_scaled.safetensors",
+    "folder": "text_encoders"
+  },
+  {
+    "repo": "Comfy-Org/Qwen-Image_ComfyUI",
+    "file": "split_files/vae/qwen_image_vae.safetensors",
+    "folder": "vae"
+  },
+  {
+    "repo": "Comfy-Org/Qwen-Image-2.1",
+    "file": "diffusion_models/qwen_image_2.1_bf16.safetensors",
+    "folder": "diffusion_models"
+  },
+  {
+    "repo": "Comfy-Org/Qwen-Image-2.1",
+    "file": "text_encoders/qwen3vl_8b_bf16.safetensors",
+    "folder": "text_encoders"
+  },
+  {
+    "repo": "Comfy-Org/Qwen-Image-2.1",
+    "file": "vae/qwen_image_2.1_vae_bf16.safetensors",
+    "folder": "vae"
+  }
+]

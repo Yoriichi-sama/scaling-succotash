@@ -1,0 +1,7 @@
+ALEX Elevation Studio V22 R17 | Automatic finishes and optional Wan video
+
+Read R17_GUIDE.md first. Back up your downloads before replacing a temporary worker.
+Use the root Dockerfile and RUNPOD_TEMP.env.example for the HTTP app.
+Keep the existing catalogue, previews, credentials and original building photographs.
+Run the included studio_local.py on your own computer.
+Look for 2026.12.13.v22-r17-github. Pick one finished result to generate a video.

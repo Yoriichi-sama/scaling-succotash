@@ -1,0 +1,33 @@
+HISTORICAL RELEASE NOTE — retained for older saved projects.
+For new V18 projects, use README.md and RUNPOD_SETUP.md.
+
+SAVED DESIGNS AND SIMPLE PROMPT — 16 OCTOBER 2026
+
+Complete repo: elevation-studio-cache-reset.zip
+Existing-install update: cache-reset-update.zip
+
+Design 1 and Design 2 (before products) are retained as design_1.png and
+design_2.png. They are never automatically deleted after material generation,
+video creation or resume. The website shows each finished design in the
+Before your materials section, with View full image and Save image links.
+These designs are also included in image and complete output ZIPs.
+Final material versions remain option_1.png and option_2.png for video selection.
+
+The new design prompt asks for the selected building type/subtype and theme,
+plus short completion and structure/camera-preservation sentences. Explicitly chosen
+colours, finish or signage are appended only when supplied; Auto adds nothing.
+No wood, stone, ACP layout or facade coverage instructions are added to this
+first design prompt. The material pass and material reports remain separate.
+
+Existing Pod (after generation finishes, stop run.sh with Ctrl+C):
+  cd /elevation-studio-pod
+  unzip -o /workspace/cache-reset-update.zip -d .
+  bash run.sh
+Use your actual app folder if different. Reload the browser page.
+No setup or model download is required for this update.
+
+Choose Generate 2 new designs to use the new prompt on a saved project.
+Resume keeps the original saved job prompts. Already-deleted designs cannot
+be reconstructed from the final product image by this update; new rounds
+save both designs. Existing retained design files with valid checkpoints
+are shown immediately. Files that are incomplete or modified are not shared.
